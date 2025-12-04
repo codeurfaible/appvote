@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: vote-app
+    env: python
+    region: frankfurt
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python app.py"
+    envVars:
+      - key: Tyty1960
+        generateValue: true
